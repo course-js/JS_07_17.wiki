@@ -13,13 +13,17 @@ If you have a desire to share important information and / or links to technology
 и/или ссылками на технологии, документации библиотек либо просто важные замечания.
 Пожалуйста оставляйте их здесь. 
 ```
+
+---
+
 Здесь используется синтаксис "Markdown" смотреть на
 * [ВикипедиЯ](https://ru.wikipedia.org/wiki/Markdown)
 * [GitHub](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [daringfireball](https://daringfireball.net/projects/markdown/syntax)
 
+_____
 
-####[nakhaev](https://github.com/nakhaev)
+#### [nakhaev](https://github.com/nakhaev) ####
 Всем советую посмотреть [Открытый курс по JavaScript от Dev-Pro и NURE IT Academy](https://dou.ua/calendar/17556/)
 
 
