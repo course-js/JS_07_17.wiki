@@ -16,8 +16,8 @@ If you have a desire to share important information and / or links to technology
 
 ---
 
-Здесь используется синтаксис "Markdown" смотреть на
-=====
+#### Здесь используется синтаксис "Markdown" смотреть на
+
 * [ВикипедиЯ](https://ru.wikipedia.org/wiki/Markdown)
 * [GitHub](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [daringfireball](https://daringfireball.net/projects/markdown/syntax)
