@@ -3,7 +3,7 @@
 ## Hi guys
 
 
-* Welcome to the wiki of our project.
+##### Welcome to the wiki of our project. #####
 If you have a desire to share important information and / or links to technology, documentation libraries or just important comments. Please leave them here.
 
 
