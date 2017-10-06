@@ -26,4 +26,5 @@ _____
 #### [nakhaev](https://github.com/nakhaev) ####
 Всем советую посмотреть [Открытый курс по JavaScript от Dev-Pro и NURE IT Academy](https://dou.ua/calendar/17556/)
 
+_____
 
