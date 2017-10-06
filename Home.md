@@ -14,3 +14,6 @@ If you have a desire to share important information and / or links to technology
 Пожалуйста оставляйте их здесь.
 ```
 
+nakhaev
+Click [here](https://github.com/StephenGrider/ReactStarter/releases)
+
