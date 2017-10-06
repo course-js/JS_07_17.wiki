@@ -1,0 +1,16 @@
+# Welcome to the wiki of our project(JS_07_17).
+
+## Hi guys
+
+
+* Welcome to the wiki of our project.
+If you have a desire to share important information and / or links to technology, documentation libraries or just important comments. Please leave them here.
+
+
+```shell
+Добро пожаловать в вики нашего проекта.
+Если у вас возникло желание поделится важной информацией
+и/или ссылками на технологии, документации библиотек либо просто важные замечания.
+Пожалуйста оставляйте их здесь.
+```
+
