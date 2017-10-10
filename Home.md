@@ -27,5 +27,9 @@ _____
 #### [nakhaev](https://github.com/nakhaev) ####
 Всем советую посмотреть [Открытый курс по JavaScript от Dev-Pro и NURE IT Academy](https://dou.ua/calendar/17556/)
 
+#### [nakhaev](https://github.com/nakhaev) ####
+Курс заканчивается в четверг, а в субботу
+http://frontend.easycode.com.ua/?utm_source=fb&utm_medium=cpc&utm_campaign=fb_cpc_webinar_front_end_trafic
+может кому интересно...
 _____
 
